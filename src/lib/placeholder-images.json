@@ -1,3 +1,40 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "before-image",
+      "description": "A placeholder showing a before state of body flaccidity.",
+      "imageUrl": "https://picsum.photos/seed/rejuva1/600/800",
+      "imageHint": "woman stomach"
+    },
+    {
+      "id": "after-image",
+      "description": "A placeholder showing an after state, with improved skin firmness.",
+      "imageUrl": "https://picsum.photos/seed/rejuva2/600/800",
+      "imageHint": "fit woman stomach"
+    },
+    {
+      "id": "program-author",
+      "description": "Portrait of the program author.",
+      "imageUrl": "https://picsum.photos/seed/rejuva3/400/400",
+      "imageHint": "woman smiling"
+    },
+    {
+      "id": "testimonial-1",
+      "description": "Avatar for the first testimonial.",
+      "imageUrl": "https://picsum.photos/seed/test1/100/100",
+      "imageHint": "woman portrait"
+    },
+    {
+      "id": "testimonial-2",
+      "description": "Avatar for the second testimonial.",
+      "imageUrl": "https://picsum.photos/seed/test2/100/100",
+      "imageHint": "person smiling"
+    },
+    {
+      "id": "testimonial-3",
+      "description": "Avatar for the third testimonial.",
+      "imageUrl": "https://picsum.photos/seed/test3/100/100",
+      "imageHint": "woman face"
+    }
+  ]
 }

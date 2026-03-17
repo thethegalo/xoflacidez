@@ -1,5 +1,5 @@
-# Firebase Studio
+# RejuvaShape
 
-This is a NextJS starter in Firebase Studio.
+This is a Next.js application for RejuvaShape, a program designed to combat body flaccidity.
 
-To get started, take a look at src/app/page.tsx.
+This project is built with Next.js and features an AI-powered personalized routine generator.
