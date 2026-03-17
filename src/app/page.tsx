@@ -8,7 +8,7 @@ export default function CellulitePage() {
         "Reduz a flacidez visivelmente",
         "Melhora a elasticidade da pele",
         "Resultados rápidos e seguros",
-        "Produto 100% Natural com Resultados Comprovados",
+        "Ebook 100% Natural com Resultados Comprovados",
         "Garantia incondicional de 7 dias",
         "Suporte no Whatsapp"
     ];
