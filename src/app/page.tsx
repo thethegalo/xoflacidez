@@ -65,7 +65,7 @@ export default function CellulitePage() {
 
                 <div className="my-8">
                     <Button asChild size="lg" className="w-full h-16 bg-primary hover:bg-primary/90 text-primary-foreground font-bold text-2xl animate-pulse">
-                        <a href="#">
+                        <a href="https://lastlink.com/p/C800B12E6/checkout-payment">
                             Garanta já o seu XoFlacidez!
                         </a>
                     </Button>

@@ -15,7 +15,7 @@ export function FinalCtaSection() {
                 </div>
                 <div className="mx-auto w-full max-w-sm space-y-2">
                     <Button asChild size="lg" className="w-full bg-accent text-accent-foreground hover:bg-accent/90 shadow-lg text-lg py-7 group animate-pulse">
-                        <a href="#">
+                        <a href="https://lastlink.com/p/C800B12E6/checkout-payment">
                             <Sparkles className="mr-2 h-5 w-5" />
                             <span>SIM, EU QUERO APROVEITAR!</span>
                             <ArrowRight className="ml-2 h-5 w-5 transition-transform group-hover:translate-x-1" />
