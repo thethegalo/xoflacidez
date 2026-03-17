@@ -2,8 +2,8 @@ import type { Metadata } from 'next';
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: 'Adeus Celulite em 21 Dias',
-  description: 'Protocolo natural com resultados reais.',
+  title: 'XoFlacidez - Diga Adeus à Flacidez',
+  description: 'Pele mais firme e jovem em poucos dias com XoFlacidez.',
 };
 
 export default function RootLayout({

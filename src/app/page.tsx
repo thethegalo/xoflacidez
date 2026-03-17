@@ -5,12 +5,11 @@ import { PlaceHolderImages } from '@/lib/placeholder-images';
 
 export default function CellulitePage() {
     const checklistItems = [
-        "Protocolo Celulite Zero - elimine até 87% da celulite em 21 dias",
-        "Lista de alimentos e hábitos que combatem ondulações na pele",
-        "Guia de massagens e rotina caseira de aplicação",
-        "PDF + Video com passo a passo guiado",
+        "Reduz a flacidez visivelmente",
+        "Melhora a elasticidade da pele",
+        "Resultados rápidos e seguros",
+        "Produto 100% Natural com Resultados Comprovados",
         "Garantia incondicional de 7 dias",
-        "Checklist Diário de Evolução – acompanhe seu progresso dia a dia e mantenha o foco",
         "Suporte no Whatsapp"
     ];
 
@@ -30,8 +29,8 @@ export default function CellulitePage() {
                 </div>
 
                 <div className="text-center my-8">
-                    <h1 className="text-4xl font-black text-foreground tracking-tight uppercase">Adeus Celulite em 21 Dias</h1>
-                    <p className="text-lg text-muted-foreground mt-1">Protocolo natural com resultados reais</p>
+                    <h1 className="text-4xl font-black text-foreground tracking-tight uppercase">Diga adeus à flacidez!</h1>
+                    <p className="text-lg text-muted-foreground mt-1">Pele mais firme e jovem em poucos dias com XoFlacidez</p>
                 </div>
 
                 {beforeAfterImage && (
@@ -40,16 +39,10 @@ export default function CellulitePage() {
                             src={beforeAfterImage.imageUrl}
                             alt={beforeAfterImage.description}
                             width={600}
-                            height={450}
+                            height={750}
                             className="rounded-lg shadow-md"
                             data-ai-hint={beforeAfterImage.imageHint}
                         />
-                        <div className="absolute top-4 right-4 bg-background/50 backdrop-blur-sm p-1 rounded-full shadow-lg">
-                            <div className="bg-primary/10 text-primary font-bold rounded-full p-3 text-center w-24 h-24 flex flex-col items-center justify-center leading-tight">
-                                <span className='font-black text-2xl'>100%</span>
-                                <span className='text-xs font-semibold'>NATURAL</span>
-                            </div>
-                        </div>
                     </div>
                 )}
 
@@ -73,7 +66,7 @@ export default function CellulitePage() {
                 <div className="my-8">
                     <Button asChild size="lg" className="w-full h-16 bg-primary hover:bg-primary/90 text-primary-foreground font-bold text-2xl animate-pulse">
                         <a href="#">
-                            SIM, EU QUERO APROVEITAR!
+                            Garanta já o seu XoFlacidez!
                         </a>
                     </Button>
                 </div>
